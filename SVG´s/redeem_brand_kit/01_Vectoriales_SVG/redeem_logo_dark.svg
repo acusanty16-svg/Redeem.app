@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
-  <rect width="800" height="500" rx="40" fill="#000000" />
-  <g fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M 240 310 L 240 130 C 240 110 255 100 275 100 L 350 100 C 395 100 420 125 420 165 C 420 205 390 225 350 225 L 270 225 C 250 225 240 240 240 260 M 355 225 L 405 300 C 415 312 428 315 445 315 L 515 315 C 580 315 620 270 620 207 C 620 145 580 100 515 100 L 460 100 C 445 100 435 110 435 125 L 435 275" stroke-width="36"/>
-    <path d="M 240 310 L 240 130 C 240 110 255 100 275 100 L 350 100 C 395 100 420 125 420 165 C 420 205 390 225 350 225 L 270 225 C 250 225 240 240 240 260 M 355 225 L 405 300 C 415 312 428 315 445 315 L 515 315 C 580 315 620 270 620 207 C 620 145 580 100 515 100 L 460 100 C 445 100 435 110 435 125 L 435 275" stroke="#000000" stroke-width="10"/>
-  </g>
-  <text x="400" y="420" font-family="Plus Jakarta Sans, Google Sans, Inter, sans-serif" font-size="68" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="-1">redeem.app</text>
-</svg>
