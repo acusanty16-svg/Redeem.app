@@ -1,19 +1,108 @@
 {
-  "versiculos": {
-    "1 Corintios": {
-      "Primer Titulo": "Salutación",
-      "1": "Pablo, llamado a ser apóstol de Jesucristo por la voluntad de Dios, y el hermano Sóstenes,",
-      "2": "a la iglesia de Dios que está en Corinto, a los santificados en Cristo Jesús, llamados a ser santos con todos los que en cualquier lugar invocan el nombre de nuestro Señor Jesucristo, Señor de ellos y nuestro: ",
-      "3": "Gracia y paz a vosotros, de Dios nuestro Padre y del Señor Jesucristo.",
-      "Segundo Titulo": "Acción de gracias por dones espirituales",
-      "4": "Gracias doy a mi Dios siempre por vosotros, por la gracia de Dios que os fue dada en Cristo Jesús;",
-      "5": ""
-    },
-    "2 Corintios": {}
+  "metadata": {
+    "version": "RVR1960",
+    "nombreVersion": "Reina-Valera 1960",
+    "idioma": "es",
+    "descripcion": "Corpus bíblico local estructurado para resolución rápida (< 2s) en redeem.app"
   },
-  "Comentario Biblico": {
+  "libros": {
     "1 Corintios": {
-      "1-9": "Todos los cristianos son dedicados y consagrados a Cristo por el bautismo, y tienen la obligación estricta de ser santos, porque en la Iglesia verdadera de Dios están todos los santificados en Cristo Jesús, llamados a ser santos, y que le invocan como el Dios manifestado en carne, para todas las bendiciones de la salvación; los cuales le reconocen y obedecen como Señor de ellos, y Señor de todo; no incluye a otras personas. El cristiano se distingue del profano y del ateo, porque no osa vivir sin oración; y se puede distinguir de los judíos y paganos en que invoca el nombre de Cristo.Nótese con cuánta frecuencia repite el apóstol en estos versículos las palabras, nuestro Señor Jesucristo. Temía no mencionarlo con bastante honra y frecuencia. El apóstol da su saludo habitual a todos los que invocan a Cristo, deseando de Dios, para ellos, la misericordia que perdona, la gracia que santifica, y la paz que consuela, a través de Jesucristo."
+      "abreviatura": "1Co",
+      "testamento": "NT",
+      "capitulos": {
+        "1": {
+          "secciones": [
+            {
+              "titulo": "Salutación",
+              "desdeVersiculo": 1,
+              "hastaVersiculo": 3
+            },
+            {
+              "titulo": "Acción de gracias por dones espirituales",
+              "desdeVersiculo": 4,
+              "hastaVersiculo": 9
+            }
+          ],
+          "versiculos": {
+            "1": "Pablo, llamado a ser apóstol de Jesucristo por la voluntad de Dios, y el hermano Sóstenes,",
+            "2": "a la iglesia de Dios que está en Corinto, a los santificados en Cristo Jesús, llamados a ser santos con todos los que en cualquier lugar invocan el nombre de nuestro Señor Jesucristo, Señor de ellos y nuestro:",
+            "3": "Gracia y paz a vosotros, de Dios nuestro Padre y del Señor Jesucristo.",
+            "4": "Gracias doy a mi Dios siempre por vosotros, por la gracia de Dios que os fue dada en Cristo Jesús;",
+            "5": "porque en todas las cosas fuisteis enriquecidos en él, en toda palabra y en toda ciencia;",
+            "6": "así como el testimonio acerca de Cristo ha sido confirmado en vosotros,",
+            "7": "de tal manera que nada os falta en ningún don, esperando la manifestación de nuestro Señor Jesucristo;",
+            "8": "el cual también os confirmará hasta el fin, para que seáis irreprensibles en el día de nuestro Señor Jesucristo.",
+            "9": "Fiel es Dios, por el cual fuisteis llamados a la comunión con su Hijo Jesucristo nuestro Señor."
+          },
+          "comentarios": [
+            {
+              "rango": "1-9",
+              "desdeVersiculo": 1,
+              "hastaVersiculo": 9,
+              "texto": "Todos los cristianos son dedicados y consagrados a Cristo por el bautismo, y tienen la obligación estricta de ser santos, porque en la Iglesia verdadera de Dios están todos los santificados en Cristo Jesús, llamados a ser santos, y que le invocan como el Dios manifestado en carne, para todas las bendiciones de la salvación; los cuales le reconocen y obedecen como Señor de ellos, y Señor de todo; no incluye a otras personas. El cristiano se distingue del profano y del ateo, porque no osa vivir sin oración; y se puede distinguir de los judíos y paganos en que invoca el nombre de Cristo. Nótese con cuánta frecuencia repite el apóstol en estos versículos las palabras, nuestro Señor Jesucristo. Temía no mencionarlo con bastante honra y frecuencia. El apóstol da su saludo habitual a todos los que invocan a Cristo, deseando de Dios, para ellos, la misericordia que perdona, la gracia que santifica, y la paz que consuela, a través de Jesucristo."
+            }
+          ]
+        }
+      }
+    },
+    "2 Corintios": {
+      "abreviatura": "2Co",
+      "testamento": "NT",
+      "capitulos": {
+        "5": {
+          "secciones": [
+            {
+              "titulo": "El ministerio de la reconciliación",
+              "desdeVersiculo": 17,
+              "hastaVersiculo": 21
+            }
+          ],
+          "versiculos": {
+            "17": "De modo que si alguno está en Cristo, nueva criatura es; las cosas viejas pasaron; he aquí todas son hechas nuevas.",
+            "18": "Y todo esto proviene de Dios, quien nos reconcilió consigo mismo por Cristo, y nos dio el ministerio de la reconciliación;",
+            "19": "que Dios estaba en Cristo reconciliando consigo al mundo, no tomándoles en cuenta a los hombres sus pecados, y nos encargó a nosotros la palabra de la reconciliación.",
+            "20": "Así que, somos embajadores en nombre de Cristo, como si Dios rogase por medio de nosotros; os rogamos en nombre de Cristo: Reconciliaos con Dios.",
+            "21": "Al que no conoció pecado, por nosotros lo hizo pecado, para que nosotros fuésemos hechos justicia de Dios en él."
+          },
+          "comentarios": []
+        }
+      }
+    },
+    "Romanos": {
+      "abreviatura": "Ro",
+      "testamento": "NT",
+      "capitulos": {
+        "8": {
+          "secciones": [
+            {
+              "titulo": "Viviendo en el Espíritu",
+              "desdeVersiculo": 1,
+              "hastaVersiculo": 11
+            }
+          ],
+          "versiculos": {
+            "1": "Ahora, pues, ninguna condenación hay para los que están en Cristo Jesús, los que no andan conforme a la carne, sino conforme al Espíritu.",
+            "2": "Porque la ley del Espíritu de vida en Cristo Jesús me ha librado de la ley del pecado y de la muerte.",
+            "3": "Porque lo que era imposible para la ley, por cuanto era débil por la carne, Dios, enviando a su Hijo en semejanza de carne de pecado y a causa del pecado, condenó al pecado en la carne;",
+            "4": "para que la justicia de la ley se cumpliese en nosotros, que no andamos conforme a la carne, sino conforme al Espíritu.",
+            "5": "Porque los que son de la carne piensan en las cosas de la carne; pero los que son del Espíritu, en las cosas del Espíritu.",
+            "6": "Porque el ocuparse de la carne es muerte, pero el ocuparse del Espíritu es vida y paz.",
+            "7": "Por cuanto los designios de la carne son enemistad contra Dios; porque no se sujetan a la ley de Dios, ni tampoco pueden;",
+            "8": "y los que viven según la carne no pueden agradar a Dios.",
+            "9": "Mas vosotros no vivís según la carne, sino según el Espíritu, si es que el Espíritu de Dios mora en vosotros. Y si alguno no tiene el Espíritu de Cristo, no es de él.",
+            "10": "Pero si Cristo está en vosotros, el cuerpo en verdad está muerto a causa del pecado, mas el espíritu vive a causa de la justicia.",
+            "11": "Y si el Espíritu de aquel que levantó de los muertos a Jesús mora en vosotros, el que levantó de los muertos a Cristo Jesús vivificará también vuestros cuerpos mortales por su Espíritu que mora en vosotros."
+          },
+          "comentarios": [
+            {
+              "rango": "1-11",
+              "desdeVersiculo": 1,
+              "hastaVersiculo": 11,
+              "texto": "Los creyentes están libres de condenación en Cristo Jesús y reciben poder mediante el Espíritu Santo para vivir conforme a la voluntad de Dios, experimentando vida y paz espiritual."
+            }
+          ]
+        }
+      }
     }
   }
 }
