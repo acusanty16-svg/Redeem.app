@@ -1,4 +1,4 @@
-package Redeem.app.Backend;
+package com.acunatoro.redeem;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

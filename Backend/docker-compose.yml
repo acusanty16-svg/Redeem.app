@@ -1,0 +1,35 @@
+services:
+  mongo:
+    image: mongo:7
+    container_name: redeem-mongo
+    restart: unless-stopped
+    # Host 26016 -> contenedor 27017.
+    # Evita chocar con el servicio MongoDB de Windows y con el otro cluster local.
+    ports:
+      - "127.0.0.1:26016:27017"
+    volumes:
+      - mongo_data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7-alpine
+    container_name: redeem-redis
+    restart: unless-stopped
+    command: ["redis-server", "--appendonly", "yes"]
+    ports:
+      - "127.0.0.1:6379:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  mongo_data:
+  redis_data:

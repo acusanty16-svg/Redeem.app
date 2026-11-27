@@ -1,4 +1,4 @@
-package Redeem.app.Backend;
+package com.acunatoro.redeem;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

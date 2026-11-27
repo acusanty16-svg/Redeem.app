@@ -1,0 +1,40 @@
+spring:
+  application:
+    name: redeem-backend
+
+  config:
+    # El orden importa: el ultimo import tiene MAS prioridad.
+    # Atlas va despues de .env para que MONGODB_URI no se pise por accidente.
+    import:
+      - optional:file:./.env[.properties]
+      - optional:file:./atlas-credentials.env[.properties]
+
+  data:
+    mongodb:
+      # Sin valor por defecto a proposito: si falta, falla al arrancar
+      # con "Could not resolve placeholder 'MONGODB_URI'" en vez de
+      # conectarse en silencio a localhost.
+      uri: ${MONGODB_URI}
+      auto-index-creation: true
+
+    redis:
+      host: ${REDIS_HOST:localhost}
+      port: ${REDIS_PORT:6379}
+      timeout: 2s
+
+  jackson:
+    default-property-inclusion: non_null
+
+app:
+  jwt:
+    secret: ${JWT_SECRET}
+    ttl: 30m
+    issuer: redeem.app
+
+server:
+  port: ${SERVER_PORT:8080}
+
+logging:
+  level:
+    root: INFO
+    com.acunatoro.redeem: DEBUG
